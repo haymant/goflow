@@ -1,10 +1,10 @@
-"use client"
-import { FlowWorkspace } from "@/components/petri/flow-workspace"
+import { Suspense } from "react"
+import HomeClient from "./HomeClient"
 
-export default function Page() {
+export default function Home() {
   return (
-    <main className="h-screen w-full bg-neutral-50 text-neutral-900">
-      <FlowWorkspace />
-    </main>
+    <Suspense fallback={<div>Loading...</div>}>
+      <HomeClient />
+    </Suspense>
   )
 }
